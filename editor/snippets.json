@@ -1,0 +1,12 @@
+{
+  "max_slice_sum": {
+    "prefix": "max_slice_sum",
+    "body": "max_slice_sum(${1:items})",
+    "description": "Max Slice Sum \u00b7 Find the largest contiguous sum in a numeric signal, allowing the empty slice with sum zero."
+  },
+  "Import max_slice_sum": {
+    "prefix": "use_max_slice_sum",
+    "body": "use vendor::max_slice_sum::max_slice_sum;",
+    "description": "Import the installed Max Slice Sum module"
+  }
+}

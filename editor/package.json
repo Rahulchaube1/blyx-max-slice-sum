@@ -1,0 +1,28 @@
+{
+  "name": "blyx-max-slice-sum",
+  "displayName": "Max Slice Sum for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Find the largest contiguous sum in a numeric signal, allowing the empty slice with sum zero.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/max_slice_sum.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-max-slice-sum.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
