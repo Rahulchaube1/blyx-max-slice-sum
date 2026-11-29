@@ -6,6 +6,9 @@ Find the largest contiguous sum in a numeric signal, allowing the empty slice wi
 
 Sequence and table processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-max-slice-sum](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-max-slice-sum.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-max-slice-sum)
+
 ## Function
 
 ```blyx
